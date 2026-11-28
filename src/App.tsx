@@ -26,8 +26,8 @@ import { ServiceDrawer } from './components/ServiceDrawer';
 type TabKey = 'map' | 'pipeline' | 'network' | 'lineage' | 'compare' | 'billing' | 'catalog';
 
 const TABS: { key: TabKey; label: string; icon: React.ReactNode }[] = [
-  { key: 'map', label: '계층 아키텍처 맵', icon: <Layers className="h-3.5 w-3.5" /> },
   { key: 'pipeline', label: '가로 5열 파이프라인', icon: <Columns3 className="h-3.5 w-3.5" /> },
+  { key: 'map', label: '계층 아키텍처 맵', icon: <Layers className="h-3.5 w-3.5" /> },
   { key: 'network', label: '인터랙티브 관계도', icon: <GitBranch className="h-3.5 w-3.5" /> },
   { key: 'lineage', label: '구 명칭·통폐합 추적', icon: <History className="h-3.5 w-3.5" /> },
   { key: 'compare', label: '헷갈리는 서비스 비교', icon: <Scale className="h-3.5 w-3.5" /> },
@@ -36,7 +36,7 @@ const TABS: { key: TabKey; label: string; icon: React.ReactNode }[] = [
 ];
 
 export const App: React.FC = () => {
-  const [activeTab, setActiveTab] = useState<TabKey>('map');
+  const [activeTab, setActiveTab] = useState<TabKey>('pipeline');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedAudience, setSelectedAudience] = useState<AudienceTag | 'ALL'>('ALL');
   const [onlyAddedIn2026, setOnlyAddedIn2026] = useState(false);
