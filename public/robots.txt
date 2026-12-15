@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /api/
+Allow: /
+
+Sitemap: https://google-ai-ecosystem-one.vercel.app/sitemap.xml
